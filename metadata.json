@@ -1,0 +1,6 @@
+{
+  "name": "MariArt — Салон красоты и парикмахерская",
+  "description": "Демо-прототип сайта салона красоты MariArt в Санкт-Петербурге (пр. Обуховской Обороны, 138к2): услуги, ориентиры цен и быстрая запись.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
