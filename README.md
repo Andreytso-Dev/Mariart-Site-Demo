@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# MariArt Salon — Interactive Landing Demo
 
-# Run and deploy your AI Studio app
+Концептуальный интерактивный лендинг-демо для салона красоты и парикмахерской **MariArt** (Санкт-Петербург, пр. Обуховской Обороны, 138к2).
 
-This contains everything you need to run your app locally.
+## Что реализовано
+* **Адаптивная вёрстка (`375px` — десктоп):** корректное отображение на смартфонах и широких экранах, мобильное меню и плавные анимации появления секций.
+* **Каталог услуг и фильтрация:** удобный просмотр направлений (волосы, ногти, уход и др.) с актуальными позициями и ценами.
+* **Сценарий быстрой записи и WhatsApp CTA:** интерактивный выбор услуги/деталей и быстрый переход в WhatsApp для связи с салоном.
+* **Локальная логика записи (`bookingLogic.ts` + тесты):** проверка и обработка параметров записи, покрытая модульными тестами (`bookingLogic.test.ts`).
 
-View your app in AI Studio: https://ai.studio/apps/2d350153-35e5-47a7-b1af-a6b3f8ded558
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Структура проекта
+```text
+├── index.html                  # Основная страница лендинга и стили
+├── src/
+│   ├── mariart_salon_hero_*.jpg
+│   ├── mariart_hair_styling_*.jpg
+│   ├── mariart_nail_studio_*.jpg
+│   ├── App.tsx                 # Компонент приложения
+│   ├── main.tsx                # Точка входа
+│   ├── index.css               # Стили
+│   ├── bookingLogic.ts         # Логика записи
+│   └── bookingLogic.test.ts    # Тесты логики записи
+└── README.md
