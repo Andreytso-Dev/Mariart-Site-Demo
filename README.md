@@ -1,4 +1,7 @@
 # MariArt Salon — Interactive Landing Demo
+# MariArt Salon Demo
+
+Демо-страница сайта: [ https://andreytso-dev.github.io/Mariart-Site-Demo/]
 
 Концептуальный интерактивный лендинг-демо для салона красоты и парикмахерской **MariArt** (Санкт-Петербург, пр. Обуховской Обороны, 138к2).
 
